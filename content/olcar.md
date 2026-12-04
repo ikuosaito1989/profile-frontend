@@ -10,11 +10,13 @@
 - Middreware
   - Docker
 - Framework
-  - NuxtJS 3 系
-  - .NET6
+  - Nuxt 4
+  - ASP.NET Core (.NET 8)
   - Playwright（SNS 運用自動化に利用）
 - Program
-  - Vue 3 系
+  - Vue 3
+  - Vuetify 4
+  - Tailwind CSS 4
   - TypeScript
   - C#
 - Storage
@@ -22,7 +24,11 @@
 - Job
   - Cloud Scheduler
 - SQL
-  - PlanetScale
+  - MySQL (ConoHa VPS)
+- Search
+  - Elasticsearch (Docker / ConoHa VPS)
+- CDN / DNS
+  - Cloudflare
 - CI/CD
   - GitHub Actions
   - Cloud Build
@@ -35,9 +41,9 @@
 
 Server Side Rendering(SSR)が必須であり、かつ知見があるフレームワークなので選定しました。
 
-- .NET6
+- ASP.NET Core
   [みんなの洋楽ランキング](https://festive-yonath-a04e1e.netlify.app/portfolio/1)で利用している
-  共通機能（メールや外部 API 連携など）を使用するため.NET6 を選定しました。コンテナ化とバージョンアップによる破壊的変更が少ないので、比較的開発が楽です。
+  共通機能（メールや外部 API 連携など）を使用するため ASP.NET Core を選定しました。コンテナ化とバージョンアップによる破壊的変更が少ないので、比較的開発が楽です。
 
 - GCP
   コストを抑えたい、コンテナでの開発でちょうど良くマッチした Cloud Run など他のサービスとの兼ね合いを
