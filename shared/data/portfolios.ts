@@ -56,9 +56,14 @@ export const portfolios: Portfolio[] = [
       'C#',
       '.NET Core',
       'Cloud Run',
-      'Cloud SQL',
+      'MySQL',
+      'Elasticsearch',
+      'ConoHa VPS',
+      'Cloudflare',
       'TypeScript',
-      'NuxtJS',
+      'Nuxt 4',
+      'Vuetify 4',
+      'Tailwind CSS 4',
       'Docker'
     ]
   },
