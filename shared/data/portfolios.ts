@@ -1,5 +1,6 @@
 import type { Portfolio } from '../types/profile'
 
+import neglegereOpendata from '../../content/neglegere-opendata.md?raw'
 import neglegere from '../../content/neglegere.md?raw'
 import lahyl from '../../content/lahyl.md?raw'
 import olcar from '../../content/olcar.md?raw'
@@ -11,6 +12,14 @@ import notFollow from '../../content/not-follow.md?raw'
 import shiningScorpion from '../../content/shining-scorpion.md?raw'
 
 export const portfolios: Portfolio[] = [
+  {
+    id: 10,
+    name: 'neglegere opendata',
+    thumbnailUrl: '/neglegere-opendata.png',
+    description: neglegereOpendata,
+    portfolioUrl: 'https://neglegere-opendata.ikuosaito1989.workers.dev/',
+    skills: ['TypeScript', 'Node.js', 'Python', 'Cloudflare Workers', 'GitHub Actions', 'Docker']
+  },
   {
     id: 9,
     name: 'チビ四駆 -セイラン-',
