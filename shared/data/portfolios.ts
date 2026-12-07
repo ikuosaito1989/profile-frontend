@@ -17,7 +17,7 @@ export const portfolios: Portfolio[] = [
     name: 'neglegere opendata',
     thumbnailUrl: '/neglegere-opendata.png',
     description: neglegereOpendata,
-    portfolioUrl: 'https://neglegere-opendata.ikuosaito1989.workers.dev/',
+    portfolioUrl: 'https://opendata.neglegere.com',
     skills: ['TypeScript', 'Node.js', 'Python', 'Cloudflare Workers', 'GitHub Actions', 'Docker']
   },
   {
