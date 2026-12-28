@@ -37,5 +37,3 @@ AI チャットでは質問とスキーマから構造化された問い合わ�
 - バックエンド：Cloudflare Workers / OpenNext / D1 / R2 / Durable Objects / Drizzle ORM
 - AI：OpenAI API / Function Calling
 - テスト・運用：Playwright / Vitest / GitHub Actions / Sentry
-
-[ソースコード（GitHub）](https://github.com/ikuosaito1989/neglegere-pos)
