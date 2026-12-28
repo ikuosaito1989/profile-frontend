@@ -13,4 +13,4 @@
 
 #### URL
 
-https://seiran.neglegere.com/
+https://seiran-racing.broadfox9.chatgpt.site/
