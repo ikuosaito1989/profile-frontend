@@ -1,5 +1,6 @@
 import type { Portfolio } from '../types/profile'
 
+import neglegerePos from '../../content/neglegere-pos.md?raw'
 import neglegereOpendata from '../../content/neglegere-opendata.md?raw'
 import neglegere from '../../content/neglegere.md?raw'
 import lahyl from '../../content/lahyl.md?raw'
@@ -13,6 +14,18 @@ import shiningScorpion from '../../content/shining-scorpion.md?raw'
 
 export const portfolios: Portfolio[] = [
   {
+    id: 11,
+    name: 'neglegere ぽす（スマホレジ）',
+    thumbnailUrl: '/neglegere-pos.jpg',
+    description: neglegerePos,
+    portfolioUrl: 'https://pos.neglegere.com/lp/',
+    skills: [
+      'Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'PWA',
+      'IndexedDB', 'Cloudflare Workers', 'Cloudflare D1', 'Cloudflare R2',
+      'Drizzle ORM', 'OpenAI API'
+    ]
+  },
+  {
     id: 10,
     name: 'neglegere opendata',
     thumbnailUrl: '/neglegere-opendata.png',
@@ -25,7 +38,7 @@ export const portfolios: Portfolio[] = [
     name: 'チビ四駆 -セイラン-',
     thumbnailUrl: '/miniyonku-ogp.png',
     description: shiningScorpion,
-    portfolioUrl: 'https://preview-shiningscorpion.ikuosaito1989.workers.dev',
+    portfolioUrl: 'https://seiran.neglegere.com/',
     skills: ['Cloudflare Workers']
   },
   {
