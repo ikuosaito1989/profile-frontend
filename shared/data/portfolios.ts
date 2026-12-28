@@ -38,7 +38,7 @@ export const portfolios: Portfolio[] = [
     name: 'チビ四駆 -セイラン-',
     thumbnailUrl: '/miniyonku-ogp.png',
     description: shiningScorpion,
-    portfolioUrl: 'https://seiran.neglegere.com/',
+    portfolioUrl: 'https://seiran-racing.broadfox9.chatgpt.site/',
     skills: ['Cloudflare Workers']
   },
   {
