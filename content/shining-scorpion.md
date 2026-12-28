@@ -13,4 +13,4 @@
 
 #### URL
 
-https://preview-shiningscorpion.ikuosaito1989.workers.dev
+https://seiran.neglegere.com/

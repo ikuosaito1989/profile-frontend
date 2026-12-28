@@ -56,6 +56,12 @@ withDefaults(
   object-fit: cover;
 }
 
+/* ぽすの LP 用ビジュアルはコピーと操作画面を切り取らずに表示する。 */
+.portfolio-item.portfolio-thumb img[src="/neglegere-pos.jpg"] {
+  object-fit: contain;
+  background-color: #ede8da;
+}
+
 /* タイトルが 1 行/2 行で混在しても画像の上端を揃える */
 .portfolio-title {
   min-height: 3rem;
