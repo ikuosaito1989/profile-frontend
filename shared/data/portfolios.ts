@@ -70,7 +70,7 @@ export const portfolios: Portfolio[] = [
   },
   {
     id: 6,
-    name: 'olcar（オルカー）',
+    name: 'olcar（オルカー）（サ終）',
     thumbnailUrl: '/olcar.jpg',
     description: olcar,
     portfolioUrl: 'https://ol-car.com/',
